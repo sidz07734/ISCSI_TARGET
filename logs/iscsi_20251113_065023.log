@@ -1,0 +1,17 @@
+2025-11-13 06:50:23 | INFO     | Session Manager initialized
+2025-11-13 06:50:23 | INFO     | Storage backend initialized: storage
+2025-11-13 06:50:23 | INFO     | ============================================================
+2025-11-13 06:50:23 | INFO     | iSCSI Target Server with AMQP
+2025-11-13 06:50:23 | INFO     | Version: 1.0.0 - Week 5 (SCSI & Storage)
+2025-11-13 06:50:23 | INFO     | ============================================================
+2025-11-13 06:50:23 | INFO     | Initializing storage...
+2025-11-13 06:50:23 | INFO     | Creating default LUN 0 (1GB)...
+2025-11-13 06:50:23 | INFO     | Created virtual disk: storage\lun0.img (1073741824 bytes, 2097152 blocks)
+2025-11-13 06:50:23 | INFO     | Opened virtual disk: storage\lun0.img (1073741824 bytes, 2097152 blocks)
+2025-11-13 06:50:23 | INFO     | Created LUN 0: storage\lun0.img
+2025-11-13 06:50:23 | INFO     | iSCSI Target Server started on 0.0.0.0:3260
+2025-11-13 06:50:23 | INFO     | Server is running. Press Ctrl+C to stop.
+2025-11-13 06:53:14 | INFO     | Interrupt received, shutting down...
+2025-11-13 06:53:14 | INFO     | Closed virtual disk: storage\lun0.img
+2025-11-13 06:53:14 | INFO     | Shutting down iSCSI Target Server...
+2025-11-13 06:53:14 | INFO     | Server stopped

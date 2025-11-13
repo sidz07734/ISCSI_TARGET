@@ -1,0 +1,6 @@
+2025-11-13 06:58:37 | INFO     | Session Manager initialized
+2025-11-13 06:58:37 | INFO     | Storage backend initialized: storage
+2025-11-13 06:58:37 | INFO     | Created READ queue with 4 threads
+2025-11-13 06:58:37 | INFO     | Created WRITE queue with 4 threads
+2025-11-13 06:58:37 | INFO     | Created ADMIN queue with 2 threads
+2025-11-13 06:58:37 | INFO     | AMQP Manager initialized

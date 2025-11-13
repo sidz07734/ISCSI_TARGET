@@ -1,0 +1,43 @@
+2025-11-13 06:45:52 | INFO     | Session Manager initialized
+2025-11-13 06:45:52 | INFO     | ============================================================
+2025-11-13 06:45:52 | INFO     | iSCSI Target Server with AMQP
+2025-11-13 06:45:52 | INFO     | Version: 1.0.0 - Week 3 (Login/Logout Protocol)
+2025-11-13 06:45:52 | INFO     | ============================================================
+2025-11-13 06:45:52 | INFO     | iSCSI Target Server started on 0.0.0.0:3260
+2025-11-13 06:45:52 | INFO     | Server is running. Press Ctrl+C to stop.
+2025-11-13 06:45:55 | INFO     | Connection #1 established from 127.0.0.1:58671
+2025-11-13 06:45:55 | DEBUG    | Connection #1 received PDU: ISCSIPDUHeader(opcode=0x3, immediate=True, final=True, task_tag=1)
+2025-11-13 06:45:55 | INFO     | Connection #1 processing LOGIN_REQUEST PDU
+2025-11-13 06:45:55 | INFO     | Connection #1 processing LOGIN_REQUEST
+2025-11-13 06:45:55 | DEBUG    | Login: Transit=True, Continue=False, CSG=0, NSG=1
+2025-11-13 06:45:55 | INFO     | Initiator: iqn.2025-01.com.initiator:test
+2025-11-13 06:45:55 | INFO     | Target: iqn.2025-01.com.iscsi:target
+2025-11-13 06:45:55 | INFO     | SessionType: Normal
+2025-11-13 06:45:55 | INFO     | Session #1 created
+2025-11-13 06:45:55 | INFO     | Created Session(id=1, initiator=iqn.2025-01.com.initiator:test, state=FREE)
+2025-11-13 06:45:55 | INFO     | Created new session TSIH=1
+2025-11-13 06:45:55 | INFO     | Security negotiation: AuthMethod=None (accepted)
+2025-11-13 06:45:55 | DEBUG    | Connection #1 sent PDU: ISCSIPDUHeader(opcode=0x23, immediate=False, final=True, task_tag=1)
+2025-11-13 06:45:55 | INFO     | Sent LOGIN_RESPONSE: status=0, TSIH=1
+2025-11-13 06:45:55 | DEBUG    | Connection #1 received PDU: ISCSIPDUHeader(opcode=0x3, immediate=True, final=True, task_tag=2)
+2025-11-13 06:45:55 | INFO     | Connection #1 processing LOGIN_REQUEST PDU
+2025-11-13 06:45:55 | INFO     | Connection #1 processing LOGIN_REQUEST
+2025-11-13 06:45:55 | DEBUG    | Login: Transit=True, Continue=False, CSG=1, NSG=3
+2025-11-13 06:45:55 | INFO     | Initiator: iqn.2025-01.com.initiator:test
+2025-11-13 06:45:55 | INFO     | Target: iqn.2025-01.com.iscsi:target
+2025-11-13 06:45:55 | INFO     | SessionType: Normal
+2025-11-13 06:45:55 | INFO     | Operational negotiation in progress
+2025-11-13 06:45:55 | DEBUG    | Connection #1 sent PDU: ISCSIPDUHeader(opcode=0x23, immediate=False, final=True, task_tag=2)
+2025-11-13 06:45:55 | INFO     | Sent LOGIN_RESPONSE: status=0, TSIH=1
+2025-11-13 06:45:55 | DEBUG    | Session #1: FREE -> FULL_FEATURE
+2025-11-13 06:45:55 | INFO     | Session #1 entered FULL_FEATURE phase
+2025-11-13 06:45:55 | DEBUG    | Connection #1 received PDU: ISCSIPDUHeader(opcode=0x6, immediate=True, final=True, task_tag=3)
+2025-11-13 06:45:55 | INFO     | Connection #1 processing LOGOUT_REQUEST PDU
+2025-11-13 06:45:55 | INFO     | Connection #1 processing LOGOUT_REQUEST
+2025-11-13 06:45:55 | DEBUG    | Connection #1 sent PDU: ISCSIPDUHeader(opcode=0x26, immediate=False, final=True, task_tag=3)
+2025-11-13 06:45:55 | INFO     | Sent LOGOUT_RESPONSE
+2025-11-13 06:45:55 | INFO     | Removing Session(id=1, initiator=iqn.2025-01.com.initiator:test, state=FULL_FEATURE)
+2025-11-13 06:45:55 | INFO     | Connection #1 closed
+2025-11-13 06:46:31 | INFO     | Interrupt received, shutting down...
+2025-11-13 06:46:31 | INFO     | Shutting down iSCSI Target Server...
+2025-11-13 06:46:31 | INFO     | Server stopped

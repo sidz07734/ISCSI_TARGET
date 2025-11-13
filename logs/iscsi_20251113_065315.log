@@ -1,0 +1,210 @@
+2025-11-13 06:53:15 | INFO     | Session Manager initialized
+2025-11-13 06:53:15 | INFO     | Storage backend initialized: storage
+2025-11-13 06:53:15 | INFO     | Created READ queue with 4 threads
+2025-11-13 06:53:15 | INFO     | Created WRITE queue with 4 threads
+2025-11-13 06:53:15 | INFO     | Created ADMIN queue with 2 threads
+2025-11-13 06:53:15 | INFO     | AMQP Manager initialized
+2025-11-13 06:53:15 | INFO     | ============================================================
+2025-11-13 06:53:15 | INFO     | iSCSI Target Server with AMQP
+2025-11-13 06:53:15 | INFO     | Version: 1.0.0 - Week 7 (AMQP Fully Integrated)
+2025-11-13 06:53:15 | INFO     | ============================================================
+2025-11-13 06:53:15 | INFO     | Initializing storage...
+2025-11-13 06:53:15 | INFO     | Opened virtual disk: storage\lun0.img (1073741824 bytes, 2097152 blocks)
+2025-11-13 06:53:15 | INFO     | Loaded existing LUN 0: storage\lun0.img
+2025-11-13 06:53:15 | INFO     | Starting AMQP Manager...
+2025-11-13 06:53:15 | INFO     | Starting AMQP Manager...
+2025-11-13 06:53:15 | DEBUG    | READ-Worker-0 started
+2025-11-13 06:53:15 | DEBUG    | READ-Worker-1 started
+2025-11-13 06:53:15 | DEBUG    | READ-Worker-2 started
+2025-11-13 06:53:15 | DEBUG    | READ-Worker-3 started
+2025-11-13 06:53:15 | INFO     | READ queue started with 4 threads
+2025-11-13 06:53:15 | DEBUG    | WRITE-Worker-0 started
+2025-11-13 06:53:15 | DEBUG    | WRITE-Worker-1 started
+2025-11-13 06:53:15 | DEBUG    | WRITE-Worker-2 started
+2025-11-13 06:53:15 | DEBUG    | WRITE-Worker-3 started
+2025-11-13 06:53:15 | INFO     | WRITE queue started with 4 threads
+2025-11-13 06:53:15 | DEBUG    | ADMIN-Worker-0 started
+2025-11-13 06:53:15 | DEBUG    | ADMIN-Worker-1 started
+2025-11-13 06:53:15 | INFO     | ADMIN queue started with 2 threads
+2025-11-13 06:53:15 | INFO     | Adaptive scaling monitor running
+2025-11-13 06:53:15 | INFO     | Adaptive scaling monitor started
+2025-11-13 06:53:15 | INFO     | AMQP Manager started
+2025-11-13 06:53:15 | INFO     | iSCSI Target Server started on 0.0.0.0:3260
+2025-11-13 06:53:15 | INFO     | Server is running. Press Ctrl+C to stop.
+2025-11-13 06:53:15 | INFO     | AMQP features enabled:
+2025-11-13 06:53:15 | INFO     |   - Separate READ/WRITE/ADMIN queues
+2025-11-13 06:53:15 | INFO     |   - Adaptive thread scaling
+2025-11-13 06:53:15 | INFO     |   - Real-time performance monitoring
+2025-11-13 06:53:20 | INFO     | Low load detected on READ queue (0.0%) - scaling down to 3 threads
+2025-11-13 06:53:20 | INFO     | Scaled READ queue: 4 -> 3 threads
+2025-11-13 06:53:20 | INFO     | Low load detected on WRITE queue (0.0%) - scaling down to 3 threads
+2025-11-13 06:53:20 | INFO     | Scaled WRITE queue: 4 -> 3 threads
+2025-11-13 06:53:25 | INFO     | Low load detected on READ queue (0.0%) - scaling down to 2 threads
+2025-11-13 06:53:25 | INFO     | Scaled READ queue: 3 -> 2 threads
+2025-11-13 06:53:25 | INFO     | Low load detected on WRITE queue (0.0%) - scaling down to 2 threads
+2025-11-13 06:53:25 | INFO     | Scaled WRITE queue: 3 -> 2 threads
+2025-11-13 06:53:45 | INFO     | ============================================================
+2025-11-13 06:53:45 | INFO     | AMQP Performance Metrics
+2025-11-13 06:53:45 | INFO     | ============================================================
+2025-11-13 06:53:45 | INFO     | 
+READ Queue:
+2025-11-13 06:53:45 | INFO     |   Queue Size: 0
+2025-11-13 06:53:45 | INFO     |   Threads: 2
+2025-11-13 06:53:45 | INFO     |   Commands Processed: 0
+2025-11-13 06:53:45 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:53:45 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:53:45 | INFO     | 
+WRITE Queue:
+2025-11-13 06:53:45 | INFO     |   Queue Size: 0
+2025-11-13 06:53:45 | INFO     |   Threads: 2
+2025-11-13 06:53:45 | INFO     |   Commands Processed: 0
+2025-11-13 06:53:45 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:53:45 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:53:45 | INFO     | 
+ADMIN Queue:
+2025-11-13 06:53:45 | INFO     |   Queue Size: 0
+2025-11-13 06:53:45 | INFO     |   Threads: 2
+2025-11-13 06:53:45 | INFO     |   Commands Processed: 0
+2025-11-13 06:53:45 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:53:45 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:53:45 | INFO     | ============================================================
+2025-11-13 06:54:15 | INFO     | ============================================================
+2025-11-13 06:54:15 | INFO     | AMQP Performance Metrics
+2025-11-13 06:54:15 | INFO     | ============================================================
+2025-11-13 06:54:15 | INFO     | 
+READ Queue:
+2025-11-13 06:54:15 | INFO     |   Queue Size: 0
+2025-11-13 06:54:15 | INFO     |   Threads: 2
+2025-11-13 06:54:15 | INFO     |   Commands Processed: 0
+2025-11-13 06:54:15 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:54:15 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:54:15 | INFO     | 
+WRITE Queue:
+2025-11-13 06:54:15 | INFO     |   Queue Size: 0
+2025-11-13 06:54:15 | INFO     |   Threads: 2
+2025-11-13 06:54:15 | INFO     |   Commands Processed: 0
+2025-11-13 06:54:15 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:54:15 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:54:15 | INFO     | 
+ADMIN Queue:
+2025-11-13 06:54:15 | INFO     |   Queue Size: 0
+2025-11-13 06:54:15 | INFO     |   Threads: 2
+2025-11-13 06:54:15 | INFO     |   Commands Processed: 0
+2025-11-13 06:54:15 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:54:15 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:54:15 | INFO     | ============================================================
+2025-11-13 06:54:45 | INFO     | ============================================================
+2025-11-13 06:54:45 | INFO     | AMQP Performance Metrics
+2025-11-13 06:54:45 | INFO     | ============================================================
+2025-11-13 06:54:45 | INFO     | 
+READ Queue:
+2025-11-13 06:54:45 | INFO     |   Queue Size: 0
+2025-11-13 06:54:45 | INFO     |   Threads: 2
+2025-11-13 06:54:45 | INFO     |   Commands Processed: 0
+2025-11-13 06:54:45 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:54:45 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:54:45 | INFO     | 
+WRITE Queue:
+2025-11-13 06:54:45 | INFO     |   Queue Size: 0
+2025-11-13 06:54:45 | INFO     |   Threads: 2
+2025-11-13 06:54:45 | INFO     |   Commands Processed: 0
+2025-11-13 06:54:45 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:54:45 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:54:45 | INFO     | 
+ADMIN Queue:
+2025-11-13 06:54:45 | INFO     |   Queue Size: 0
+2025-11-13 06:54:45 | INFO     |   Threads: 2
+2025-11-13 06:54:45 | INFO     |   Commands Processed: 0
+2025-11-13 06:54:45 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:54:45 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:54:45 | INFO     | ============================================================
+2025-11-13 06:55:16 | INFO     | ============================================================
+2025-11-13 06:55:16 | INFO     | AMQP Performance Metrics
+2025-11-13 06:55:16 | INFO     | ============================================================
+2025-11-13 06:55:16 | INFO     | 
+READ Queue:
+2025-11-13 06:55:16 | INFO     |   Queue Size: 0
+2025-11-13 06:55:16 | INFO     |   Threads: 2
+2025-11-13 06:55:16 | INFO     |   Commands Processed: 0
+2025-11-13 06:55:16 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:55:16 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:55:16 | INFO     | 
+WRITE Queue:
+2025-11-13 06:55:16 | INFO     |   Queue Size: 0
+2025-11-13 06:55:16 | INFO     |   Threads: 2
+2025-11-13 06:55:16 | INFO     |   Commands Processed: 0
+2025-11-13 06:55:16 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:55:16 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:55:16 | INFO     | 
+ADMIN Queue:
+2025-11-13 06:55:16 | INFO     |   Queue Size: 0
+2025-11-13 06:55:16 | INFO     |   Threads: 2
+2025-11-13 06:55:16 | INFO     |   Commands Processed: 0
+2025-11-13 06:55:16 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:55:16 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:55:16 | INFO     | ============================================================
+2025-11-13 06:55:46 | INFO     | ============================================================
+2025-11-13 06:55:46 | INFO     | AMQP Performance Metrics
+2025-11-13 06:55:46 | INFO     | ============================================================
+2025-11-13 06:55:46 | INFO     | 
+READ Queue:
+2025-11-13 06:55:46 | INFO     |   Queue Size: 0
+2025-11-13 06:55:46 | INFO     |   Threads: 2
+2025-11-13 06:55:46 | INFO     |   Commands Processed: 0
+2025-11-13 06:55:46 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:55:46 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:55:46 | INFO     | 
+WRITE Queue:
+2025-11-13 06:55:46 | INFO     |   Queue Size: 0
+2025-11-13 06:55:46 | INFO     |   Threads: 2
+2025-11-13 06:55:46 | INFO     |   Commands Processed: 0
+2025-11-13 06:55:46 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:55:46 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:55:46 | INFO     | 
+ADMIN Queue:
+2025-11-13 06:55:46 | INFO     |   Queue Size: 0
+2025-11-13 06:55:46 | INFO     |   Threads: 2
+2025-11-13 06:55:46 | INFO     |   Commands Processed: 0
+2025-11-13 06:55:46 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:55:46 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:55:46 | INFO     | ============================================================
+2025-11-13 06:55:50 | INFO     | Interrupt received, shutting down...
+2025-11-13 06:55:50 | INFO     | ============================================================
+2025-11-13 06:55:50 | INFO     | AMQP Performance Metrics
+2025-11-13 06:55:50 | INFO     | ============================================================
+2025-11-13 06:55:50 | INFO     | 
+READ Queue:
+2025-11-13 06:55:50 | INFO     |   Queue Size: 0
+2025-11-13 06:55:50 | INFO     |   Threads: 2
+2025-11-13 06:55:50 | INFO     |   Commands Processed: 0
+2025-11-13 06:55:50 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:55:50 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:55:50 | INFO     | 
+WRITE Queue:
+2025-11-13 06:55:50 | INFO     |   Queue Size: 0
+2025-11-13 06:55:50 | INFO     |   Threads: 2
+2025-11-13 06:55:50 | INFO     |   Commands Processed: 0
+2025-11-13 06:55:50 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:55:50 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:55:50 | INFO     | 
+ADMIN Queue:
+2025-11-13 06:55:50 | INFO     |   Queue Size: 0
+2025-11-13 06:55:50 | INFO     |   Threads: 2
+2025-11-13 06:55:50 | INFO     |   Commands Processed: 0
+2025-11-13 06:55:50 | INFO     |   Avg Processing Time: 0.0000s
+2025-11-13 06:55:50 | INFO     |   Avg Wait Time: 0.0000s
+2025-11-13 06:55:50 | INFO     | ============================================================
+2025-11-13 06:55:50 | INFO     | Stopping AMQP Manager...
+2025-11-13 06:55:50 | INFO     | READ queue stopped
+2025-11-13 06:55:50 | DEBUG    | READ-Worker-3 stopped
+2025-11-13 06:55:50 | DEBUG    | READ-Worker-1 stopped
+2025-11-13 06:55:50 | INFO     | WRITE queue stopped
+2025-11-13 06:55:50 | DEBUG    | WRITE-Worker-0 stopped
+2025-11-13 06:55:50 | DEBUG    | WRITE-Worker-3 stopped
+2025-11-13 06:55:50 | INFO     | ADMIN queue stopped
+2025-11-13 06:55:50 | DEBUG    | ADMIN-Worker-1 stopped
+2025-11-13 06:55:50 | DEBUG    | ADMIN-Worker-0 stopped
+2025-11-13 06:55:50 | INFO     | AMQP Manager stopped
+2025-11-13 06:55:50 | INFO     | Closed virtual disk: storage\lun0.img
+2025-11-13 06:55:50 | INFO     | Shutting down iSCSI Target Server...
+2025-11-13 06:55:50 | INFO     | Server stopped

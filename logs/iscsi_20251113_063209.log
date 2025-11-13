@@ -1,0 +1,13 @@
+2025-11-13 06:32:09 | INFO     | ============================================================
+2025-11-13 06:32:09 | INFO     | iSCSI Target Server with AMQP
+2025-11-13 06:32:09 | INFO     | Version: 1.0.0 - Week 1 (TCP Foundation)
+2025-11-13 06:32:09 | INFO     | ============================================================
+2025-11-13 06:32:09 | INFO     | iSCSI Target Server started on 0.0.0.0:3260
+2025-11-13 06:32:09 | INFO     | Server is running. Press Ctrl+C to stop.
+2025-11-13 06:32:25 | INFO     | Connection #1 established from 127.0.0.1:65476
+2025-11-13 06:32:25 | DEBUG    | Connection #1 received 19 bytes
+2025-11-13 06:32:26 | INFO     | Connection #1 closed by client
+2025-11-13 06:32:26 | INFO     | Connection #1 closed
+2025-11-13 06:33:04 | INFO     | Interrupt received, shutting down...
+2025-11-13 06:33:04 | INFO     | Shutting down iSCSI Target Server...
+2025-11-13 06:33:04 | INFO     | Server stopped

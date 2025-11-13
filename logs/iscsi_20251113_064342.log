@@ -1,0 +1,10 @@
+2025-11-13 06:43:42 | INFO     | Session Manager initialized
+2025-11-13 06:43:42 | INFO     | ============================================================
+2025-11-13 06:43:42 | INFO     | iSCSI Target Server with AMQP
+2025-11-13 06:43:42 | INFO     | Version: 1.0.0 - Week 3 (Login/Logout Protocol)
+2025-11-13 06:43:42 | INFO     | ============================================================
+2025-11-13 06:43:42 | INFO     | iSCSI Target Server started on 0.0.0.0:3260
+2025-11-13 06:43:42 | INFO     | Server is running. Press Ctrl+C to stop.
+2025-11-13 06:43:52 | INFO     | Interrupt received, shutting down...
+2025-11-13 06:43:52 | INFO     | Shutting down iSCSI Target Server...
+2025-11-13 06:43:52 | INFO     | Server stopped
